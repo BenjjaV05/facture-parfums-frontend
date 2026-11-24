@@ -1,6 +1,7 @@
 import { render, screen, waitFor } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vitest'
 import AdminPage from '../AdminPage.jsx'
+import { createAvailableProductRows } from '../../utils/productInventoryExport.js'
 
 const mockAdminSession = { id: 1, rol: 'ADMIN' }
 const mockProducts = [{
@@ -40,5 +41,23 @@ describe('AdminPage', () => {
     )
 
     await waitFor(() => expect(mockNavigate).toHaveBeenCalledWith('/'))
+  })
+
+  it('Exporta solo tallas con stock e incluye el total de unidades del modelo', () => {
+    const rows = createAvailableProductRows([
+      ...mockProducts,
+      {
+        id: 2,
+        nombreModelo: 'Sin stock',
+        tipoCategoria: 'Jordan',
+        precio: 100000,
+        tallasDisponibles: { 40: 0 },
+      },
+    ])
+
+    expect(rows).toEqual([
+      { id: 1, name: 'Air Max 90', category: 'Nike Urbano', price: 129990, size: '39', available: 2, totalStock: 5 },
+      { id: 1, name: 'Air Max 90', category: 'Nike Urbano', price: 129990, size: '40', available: 3, totalStock: 5 },
+    ])
   })
 })

@@ -132,6 +132,37 @@
     transform: translateY(-2px);
 }
 
+/* INICIO DE SESIÓN CON GOOGLE */
+.legacy-page-login .google-login-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 16px 0;
+    color: #888888;
+    font-size: 0.75rem;
+}
+
+.legacy-page-login .google-login-divider::before,
+.legacy-page-login .google-login-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #333333;
+}
+
+.legacy-page-login .google-signin-button {
+    display: flex;
+    justify-content: center;
+    min-height: 44px;
+}
+
+.legacy-page-login .google-config-message {
+    color: #888888;
+    font-size: 0.78rem;
+    text-align: center;
+    margin: 8px 0;
+}
+
 /* BOTÓN VOLVER ATRÁS */
 .legacy-page-login .btn-back {
     display: block;

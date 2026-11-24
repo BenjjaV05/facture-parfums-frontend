@@ -78,6 +78,26 @@
     border-color: #FF0033;
 }
 
+.legacy-page-register .custom-input.is-invalid {
+    border-color: #ff667f;
+}
+
+.legacy-page-register .field-error,
+.legacy-page-register .field-hint {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+.legacy-page-register .field-error {
+    color: #ff8a9d;
+}
+
+.legacy-page-register .field-hint {
+    color: #aaa;
+}
+
 /* DISTRIBUCIÓN DE REGIÓN Y COMUNA LADO A LADO */
 .legacy-page-register .row-selects {
     display: flex;

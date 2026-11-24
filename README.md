@@ -24,7 +24,10 @@ Por defecto la app consulta `http://localhost:8080`. Para usar otra instancia, c
 
 ```text
 VITE_API_URL=http://localhost:8080
+VITE_GOOGLE_CLIENT_ID=tu-client-id.apps.googleusercontent.com
 ```
+
+Para habilitar **Continuar con Google**, crea también una credencial OAuth 2.0 de tipo _Cliente web_ en Google Cloud Console y autoriza el origen de tu frontend. El backend debe exponer `POST /api/auth/google` y recibir `{ "credential": "<ID_TOKEN>" }`; debe validar el ID token con Google y devolver el usuario de la aplicación.
 
 El frontend mantiene un catálogo local de respaldo para que la interfaz se pueda revisar sin el servicio. Las operaciones de cuenta, carrito, inventario y boletas requieren un backend compatible con la API original.
 

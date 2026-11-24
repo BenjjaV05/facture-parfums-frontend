@@ -57,6 +57,35 @@
   overflow: hidden;
 }
 
+.legacy-page-admin .admin-catalog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.legacy-page-admin .admin-catalog-heading h2 {
+  margin: 0 0 18px;
+}
+
+.legacy-page-admin .admin-catalog-heading button {
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0 0 18px;
+  padding: 9px 12px;
+  border: 1px solid var(--admin-red);
+  background: var(--admin-red);
+  color: #fff;
+  cursor: pointer;
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+.legacy-page-admin .admin-catalog-heading button:disabled {
+  cursor: wait;
+  opacity: .7;
+}
+
 .legacy-page-admin .admin-product-list {
   max-height: 680px;
   overflow-y: auto;

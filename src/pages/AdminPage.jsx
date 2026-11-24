@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { categoryLabel, productName } from '../utils/catalog.js'
+import { createAvailableProductRows, downloadAvailableProducts } from '../utils/productInventoryExport.js'
 import { resolveProductImage } from '../assets/images.js'
 import AdminNavigation from '../components/AdminNavigation.jsx'
 
@@ -20,6 +21,7 @@ export default function AdminPage({ session, products, setProducts, setNotice, n
   const [image, setImage] = useState('')
   const [sizes, setSizes] = useState([{ size: '', stock: '' }])
   const [editingProduct, setEditingProduct] = useState(null)
+  const [exporting, setExporting] = useState(false)
   const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
   const productApi = `${base}/api/productos`
   const categoryApi = `${base}/api/tipos-categoria`
@@ -70,6 +72,22 @@ export default function AdminPage({ session, products, setProducts, setNotice, n
       resetProduct()
     } catch (error) { setNotice({ type: 'error', text: error.message || 'No se pudo conectar con el inventario.' }) }
   }
+  const exportProducts = async () => {
+    const availableProducts = createAvailableProductRows(products)
+    if (!availableProducts.length) {
+      setNotice({ type: 'error', text: 'No hay productos con unidades disponibles para exportar.' })
+      return
+    }
+    setExporting(true)
+    try {
+      await downloadAvailableProducts(products)
+      setNotice({ type: 'success', text: 'Se descargó el Excel de productos disponibles.' })
+    } catch (error) {
+      setNotice({ type: 'error', text: error.message || 'No se pudo generar el Excel de productos.' })
+    } finally {
+      setExporting(false)
+    }
+  }
   const editProduct = (product) => {
     setEditingProduct(product.id)
     setName(productName(product)); setDescription(product.descripcion || ''); setCategory(categoryLabel(product)); setPrice(String(product.precio || '')); setImage(product.linkImagen || '')
@@ -111,7 +129,7 @@ export default function AdminPage({ session, products, setProducts, setNotice, n
             {editingProduct && <button className="button button-dark" type="button" onClick={resetProduct}>Cancelar edición</button>}
           </form>
           <div className="products-panel">
-            <h2>Catálogo ({products.length})</h2>
+            <div className="admin-catalog-heading"><h2>Catálogo ({products.length})</h2><button type="button" onClick={exportProducts} disabled={exporting}>{exporting ? 'Generando Excel…' : 'Descargar Excel'}</button></div>
             <div className="admin-product-list">
               {products.map((product) => <div className="admin-product-row" key={product.id}>
                 <img src={resolveProductImage(product.linkImagen)} alt="" />

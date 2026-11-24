@@ -218,6 +218,42 @@ function App() {
     navigate('/carrito')
   }
 
+  async function submitGoogleLogin(response) {
+    if (!response?.credential) {
+      setNotice({ type: 'error', text: 'No se pudo obtener la credencial de Google.' })
+      return
+    }
+    setBusy(true)
+    try {
+      const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+      const apiResponse = await fetch(`${base}/api/auth/google`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ credential: response.credential }),
+      })
+      if (!apiResponse.ok) throw new Error((await apiResponse.text()) || 'No se pudo iniciar sesión con Google.')
+      const result = await apiResponse.json()
+      const user = result.usuario || result.user || result.cliente || result.data || result
+      localStorage.setItem('usuarioSesion', JSON.stringify(user))
+      setCart([])
+      setSession(user)
+      setNotice({ type: 'success', text: `¡Bienvenido/a, ${user.pnombre || user.nombreCompleto || user.name || user.email}!` })
+
+      const role = String(user.rol || user.role || '').toUpperCase()
+      const requestedDestination = new URLSearchParams(query).get('redirect')
+      let customerDestination = '/marcas'
+      if (requestedDestination?.startsWith('/')) {
+        const redirectUrl = new URL(requestedDestination, window.location.origin)
+        if (redirectUrl.origin === window.location.origin) customerDestination = `${redirectUrl.pathname}${redirectUrl.search}${redirectUrl.hash}`
+      }
+      navigate(role === 'ADMIN' ? '/admin' : role === 'VENDEDOR' ? '/admin/productos' : customerDestination)
+    } catch (error) {
+      setNotice({ type: 'error', text: error.message || 'No se pudo iniciar sesión con Google.' })
+    } finally {
+      setBusy(false)
+    }
+  }
+
   async function submitLogin(event) {
     event.preventDefault()
     const form = new FormData(event.currentTarget)
@@ -420,7 +456,7 @@ function App() {
     if (normalizedPath === '/pago') return <PaymentPage />
     if (normalizedPath === '/carrito') return <CartPage cart={cart} session={session} navigate={navigate} updateCart={updateCart} removeCartItem={removeCartItem} clearCart={clearCart} submitOrder={submitCartOrder} busy={busy} />
     if (normalizedPath === '/acceso') return <AccessPage navigate={navigate} />
-    if (normalizedPath === '/login') return <LoginPage submitLogin={submitLogin} busy={busy} navigate={navigate} />
+    if (normalizedPath === '/login') return <LoginPage submitLogin={submitLogin} submitGoogleLogin={submitGoogleLogin} busy={busy} navigate={navigate} />
     if (normalizedPath === '/registro') return <RegisterPage submitRegistration={submitRegistration} busy={busy} navigate={navigate} />
     if (normalizedPath === '/checkout') return <CheckoutPage cart={cart} session={session} submitCheckout={submitCheckout} busy={busy} />
     if (normalizedPath === '/compra-exitosa') return <ReceiptPage receipt={receipt} navigate={navigate} />
