@@ -20,10 +20,10 @@ npm run preview
 
 ## Backend
 
-Por defecto la app consulta `http://localhost:8080`. Para usar otra instancia, crea un archivo `.env.local` en la raíz:
+Por defecto la app consulta `https://facture-parfums-api.onrender.com`. Para usar otra instancia, crea un archivo `.env.local` en la raíz:
 
 ```text
-VITE_API_URL=http://localhost:8080
+VITE_API_URL=https://facture-parfums-api.onrender.com
 VITE_GOOGLE_CLIENT_ID=tu-client-id.apps.googleusercontent.com
 ```
 

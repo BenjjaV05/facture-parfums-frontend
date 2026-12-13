@@ -99,7 +99,7 @@ export function BrandsPage({ navigate, products }) {
       .map((product) => product.tipoCategoria || product.tipoCategoriaNombre)
       .filter(categoryName)
       .map((category) => [categorySlug(categoryName(category)), category])).values()]
-    const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+    const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
     const controller = new AbortController()
     fetch(`${base}/api/tipos-categoria`, { signal: controller.signal })
       .then((response) => { if (!response.ok) throw new Error('No se pudieron cargar las categorías.'); return response.json() })
@@ -155,7 +155,7 @@ export function JournalPage({ navigate }) {
   const [status, setStatus] = useState('loading')
 
   useEffect(() => {
-    const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+    const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
     const controller = new AbortController()
     fetch(`${base}/api/blogs`, { signal: controller.signal })
       .then((response) => { if (!response.ok) throw new Error('No se pudo cargar el contenido.'); return response.json() })
@@ -184,7 +184,7 @@ export function BlogDetailPage({ blogId, navigate }) {
 
   useEffect(() => {
     if (!blogId) { setStatus('missing'); return undefined }
-    const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+    const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
     const controller = new AbortController()
     fetch(`${base}/api/blogs`, { signal: controller.signal })
       .then((response) => { if (!response.ok) throw new Error('No se pudo cargar el artículo.'); return response.json() })

@@ -20,7 +20,7 @@ function useAdminOrders(session, enabled) {
   const [orders, setOrders] = useState([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
-  const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+  const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
 
   useEffect(() => {
     if (!enabled) return undefined
@@ -56,7 +56,7 @@ function useAdminOrderSummary(enabled) {
   const [summary, setSummary] = useState({ quantity: 0, sales: 0 })
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
-  const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+  const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
 
   useEffect(() => {
     if (!enabled) return undefined
@@ -111,7 +111,7 @@ function AdminOrderDetails({ id, onClose }) {
   const [order, setOrder] = useState(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
-  const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+  const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
 
   useEffect(() => {
     const controller = new AbortController()
@@ -215,7 +215,7 @@ export function AdminProfilePage({ session, onSessionUpdate, navigate }) {
     setMessage('')
     try {
       if (/^\d+$/.test(String(session?.id))) {
-        const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+        const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
         const response = await fetch(`${base}/api/clientes/${session.id}`, {
           method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(form),
         })

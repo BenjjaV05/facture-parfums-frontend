@@ -127,7 +127,7 @@ function App() {
   }, [cart])
 
   useEffect(() => {
-    const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+    const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
     const controller = new AbortController()
     fetch(`${base}/api/productos`, { signal: controller.signal })
       .then((response) => { if (!response.ok) throw new Error('No fue posible consultar el catálogo.'); return response.json() })
@@ -139,7 +139,7 @@ function App() {
   useEffect(() => {
     if (!/^\d+$/.test(String(session?.id))) return undefined
     const controller = new AbortController()
-    const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+    const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
     fetch(`${base}/api/clientes/${session.id}/carrito`, { signal: controller.signal })
       .then((response) => { if (!response.ok) throw new Error('No se pudo sincronizar tu carrito.'); return response.json() })
       .then((result) => {
@@ -199,7 +199,7 @@ function App() {
     }
     if (/^\d+$/.test(String(session.id)) && /^\d+$/.test(String(product.id))) {
       try {
-        const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+        const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
         const response = await fetch(`${base}/api/clientes/${session.id}/carrito/items`, {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ productoId: Number(product.id), talla: String(size), cantidad: Number(amount) }),
@@ -225,7 +225,7 @@ function App() {
     }
     setBusy(true)
     try {
-      const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+      const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
       const apiResponse = await fetch(`${base}/api/auth/google`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -265,7 +265,7 @@ function App() {
     if (email.toLowerCase() === 'vendedor@gmail.com' && password === 'vendedor') user = { id: 'seller', email, pnombre: 'Vendedor', rol: 'VENDEDOR' }
     try {
       if (!user) {
-        const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+        const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
         const response = await fetch(`${base}/api/clientes/login`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, contrasena: password }) })
         if (!response.ok) throw new Error((await response.text()) || 'Correo o contraseña incorrectos.')
         user = await response.json()
@@ -308,7 +308,7 @@ function App() {
     }
     if (/^\d+$/.test(String(session?.id)) && /^\d+$/.test(String(item.productoId))) {
       try {
-        const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+        const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
         const response = await fetch(`${base}/api/clientes/${session.id}/carrito/items/${item.productoId}`, {
           method: 'PUT', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ talla: item.talla, cantidad: nextAmount }),
@@ -326,7 +326,7 @@ function App() {
     const item = cart[index]
     if (/^\d+$/.test(String(session?.id)) && /^\d+$/.test(String(item.productoId))) {
       try {
-        const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+        const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
         const response = await fetch(`${base}/api/clientes/${session.id}/carrito/items/${item.productoId}?talla=${encodeURIComponent(item.talla)}`, { method: 'DELETE' })
         if (!response.ok) throw new Error((await response.text()) || 'No se pudo eliminar el producto.')
       } catch (error) {
@@ -340,7 +340,7 @@ function App() {
   async function clearCart() {
     if (/^\d+$/.test(String(session?.id))) {
       try {
-        const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+        const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
         const response = await fetch(`${base}/api/clientes/${session.id}/carrito`, { method: 'DELETE' })
         if (!response.ok) throw new Error((await response.text()) || 'No se pudo vaciar el carrito.')
       } catch (error) {
@@ -359,7 +359,7 @@ function App() {
     }
     setBusy(true)
     try {
-      const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+      const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
       const address = [session.direccion, session.region, session.comuna].filter(Boolean).join(', ') || 'Por confirmar'
       const response = await fetch(`${base}/api/clientes/${session.id}/boletas`, {
         method: 'POST',
@@ -388,7 +388,7 @@ function App() {
     if (!cart.length) return
     setBusy(true)
     try {
-      const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+      const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
       const address = String(new FormData(event.currentTarget).get('address') || '')
       const response = await fetch(`${base}/api/clientes/${session.id}/boletas`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ metodoPago: 'Pendiente', direccion: address }) })
       if (!response.ok) throw new Error((await response.text()) || 'No se pudo confirmar la compra.')
@@ -431,7 +431,7 @@ function App() {
     }
     setBusy(true)
     try {
-      const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+      const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
       const response = await fetch(`${base}/api/clientes`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

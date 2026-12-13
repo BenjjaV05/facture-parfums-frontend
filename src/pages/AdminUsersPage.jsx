@@ -8,7 +8,7 @@ function PurchaseHistoryPanel({ user, onClose }) {
   const [loading, setLoading] = useState(true)
   const [message, setMessage] = useState('')
   const userId = user.id ?? user.idCliente
-  const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+  const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
 
   useEffect(() => {
     const controller = new AbortController()
@@ -40,7 +40,7 @@ export default function AdminUsersPage({ session, navigate, setNotice }) {
   const [message, setMessage] = useState('')
   const [loading, setLoading] = useState(true)
   const [saving, setSaving] = useState(false)
-  const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+  const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
   const customerApi = `${base}/api/clientes`
 
   useEffect(() => {

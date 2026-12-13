@@ -22,7 +22,7 @@ export default function AdminPage({ session, products, setProducts, setNotice, n
   const [sizes, setSizes] = useState([{ size: '', stock: '' }])
   const [editingProduct, setEditingProduct] = useState(null)
   const [exporting, setExporting] = useState(false)
-  const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+  const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
   const productApi = `${base}/api/productos`
   const categoryApi = `${base}/api/tipos-categoria`
   const categoryOptions = [...new Set(categories.map(categoryName).filter(Boolean))]

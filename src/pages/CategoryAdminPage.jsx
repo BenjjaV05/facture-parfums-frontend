@@ -15,7 +15,7 @@ export default function CategoryAdminPage({ session, navigate }) {
   const [loading, setLoading] = useState(true)
   const [saving, setSaving] = useState(false)
   const [deletingId, setDeletingId] = useState(null)
-  const base = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+  const base = import.meta.env.VITE_API_URL || 'https://facture-parfums-api.onrender.com'
   const categoryApi = `${base}/api/tipos-categoria`
 
   useEffect(() => {
