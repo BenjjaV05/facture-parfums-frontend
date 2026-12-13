@@ -1,4 +1,4 @@
-import { categoryLabel, money, productName } from '../utils/catalog.js'
+import { categoryLabel, categorySlug, money, productName } from '../utils/catalog.js'
 import { resolveProductImage } from '../assets/images.js'
 
 export default function ProductCard({ product, index, navigate }) {
@@ -8,7 +8,7 @@ export default function ProductCard({ product, index, navigate }) {
   const image = resolveProductImage(product.linkImagen)
 
   return (
-    <article className="card" data-index={index}>
+    <article className="card" data-index={index} data-category={categorySlug(categoryLabel(product))}>
       {[1, 2, 3].map((slide) => <input key={slide} type="radio" name={`sneaker-${suffix}`} id={`sneaker-${suffix}-${slide}`} className={`r-${slide}`} defaultChecked={slide === 1} />)}
       <div className="slider" role="group" aria-label={`Imágenes de ${productName(product)}`}>
         {[1, 2, 3].map((slide) => <button key={slide} type="button" className={`slide img-${slide}`} aria-label={`Ver imagen ${slide} de ${productName(product)}`} onClick={() => navigate(detailPath)}><img src={image} alt={productName(product)} loading="lazy" /></button>)}

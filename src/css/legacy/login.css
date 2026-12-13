@@ -12,7 +12,7 @@
 
 /* FONDO EN DIAGONAL: NEGRO Y ROJO (COMO LA SEGUNDA IMAGEN) */
 body {
-    background: linear-gradient(135deg, #000000 0%, #000000 60%, #FF0033 60%, #FF0033 100%);
+    background: linear-gradient(135deg, #000000 0%, #000000 60%, #D4AF37 60%, #D4AF37 100%);
     background-attachment: fixed;
     min-height: 100vh;
 }
@@ -77,7 +77,7 @@ body {
     font-style: italic;
     text-transform: uppercase;
     margin-bottom: 25px;
-    border-bottom: 2px solid #FF0033;
+    border-bottom: 2px solid #D4AF37;
     padding-bottom: 8px;
 }
 
@@ -108,13 +108,13 @@ body {
 }
 
 .custom-input:focus {
-    border-color: #FF0033;
+    border-color: #D4AF37;
 }
 
 /* BOTÓN INICIAR SESIÓN */
 .btn-red-submit {
     width: 100%;
-    background-color: #FF0033;
+    background-color: #D4AF37;
     color: #ffffff;
     border: none;
     padding: 14px 0;
@@ -128,7 +128,7 @@ body {
 }
 
 .btn-red-submit:hover {
-    background-color: #cc0029;
+    background-color: #b8860b;
     transform: translateY(-2px);
 }
 

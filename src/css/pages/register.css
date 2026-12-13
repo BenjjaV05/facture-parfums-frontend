@@ -12,7 +12,7 @@
 
 /* FONDO DIVIDIDO: ROJO ARRIBA (50%) Y NEGRO ABAJO (50%) */
 .legacy-page-register {
-    background: linear-gradient(to bottom, #FF0033 0%, #FF0033 50%, #000000 50%, #000000 100%);
+    background: linear-gradient(to bottom, #D4AF37 0%, #D4AF37 50%, #000000 50%, #000000 100%);
     background-attachment: fixed;
     min-height: 100vh;
 }
@@ -44,7 +44,7 @@
     font-style: italic;
     text-transform: uppercase;
     margin-bottom: 25px;
-    border-bottom: 2px solid #FF0033;
+    border-bottom: 2px solid #D4AF37;
     padding-bottom: 8px;
 }
 
@@ -75,11 +75,11 @@
 }
 
 .legacy-page-register .custom-input:focus {
-    border-color: #FF0033;
+    border-color: #D4AF37;
 }
 
 .legacy-page-register .custom-input.is-invalid {
-    border-color: #ff667f;
+    border-color: #f4c95d;
 }
 
 .legacy-page-register .field-error,
@@ -91,7 +91,7 @@
 }
 
 .legacy-page-register .field-error {
-    color: #ff8a9d;
+    color: #f4c95d;
 }
 
 .legacy-page-register .field-hint {
@@ -117,7 +117,7 @@
 
 .legacy-page-register .btn-red-select {
     width: 100%;
-    background-color: #FF0033;
+    background-color: #666666;
     color: #ffffff;
     font-weight: bold;
     font-size: 0.85rem;
@@ -132,8 +132,10 @@
     transition: background-color 0.2s ease;
 }
 
-.legacy-page-register .btn-red-select:hover {
-    background-color: #cc0029;
+.legacy-page-register .btn-red-select:hover:not(:disabled),
+.legacy-page-register .btn-red-select:focus-visible,
+.legacy-page-register .btn-red-select.is-selected {
+    background-color: #D4AF37;
 }
 
 .legacy-page-register .btn-red-select:disabled {
@@ -157,7 +159,7 @@
     left: 0;
     width: 100%;
     background-color: #141414;
-    border: 2px solid #FF0033;
+    border: 2px solid #D4AF37;
     border-radius: 8px;
     max-height: 170px; /* Limita la altura de las opciones */
     overflow-y: auto;
@@ -171,6 +173,7 @@
 
 .legacy-page-register .custom-option {
     padding: 10px 14px;
+    background-color: #666666;
     color: #ffffff;
     font-size: 0.85rem;
     cursor: pointer;
@@ -182,8 +185,9 @@
     border-bottom: none;
 }
 
-.legacy-page-register .custom-option:hover {
-    background-color: #FF0033;
+.legacy-page-register .custom-option:hover,
+.legacy-page-register .custom-option.is-selected {
+    background-color: #D4AF37;
     color: #ffffff;
 }
 
@@ -197,18 +201,18 @@
 }
 
 .legacy-page-register .custom-options-menu::-webkit-scrollbar-thumb {
-    background: #FF0033;
+    background: #D4AF37;
     border-radius: 4px;
 }
 
 .legacy-page-register .custom-options-menu::-webkit-scrollbar-thumb:hover {
-    background: #cc0029;
+    background: #b8860b;
 }
 
 /* BOTÓN REGISTRAR ROJO */
 .legacy-page-register .btn-red-submit {
     width: 100%;
-    background-color: #FF0033;
+    background-color: #D4AF37;
     color: #ffffff;
     border: none;
     padding: 14px 0;
@@ -222,7 +226,7 @@
 }
 
 .legacy-page-register .btn-red-submit:hover {
-    background-color: #cc0029;
+    background-color: #b8860b;
     transform: translateY(-2px);
 }
 
@@ -263,7 +267,7 @@
 }
 
 .legacy-page-register .right-side {
-    background-color: #FF0033;
+    background-color: #D4AF37;
 }
 
 .legacy-page-register .content-card {
@@ -283,7 +287,7 @@
     font-style: italic;
     text-transform: uppercase;
     margin-bottom: 15px;
-    border-bottom: 2px solid #FF0033;
+    border-bottom: 2px solid #D4AF37;
     padding-bottom: 8px;
 }
 

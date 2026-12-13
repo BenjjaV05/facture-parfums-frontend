@@ -44,7 +44,7 @@
 .legacy-root nav.navbar,
 .legacy-root .bg-body-tertiary {
   background-color: #ffffff !important;
-  border-bottom: 3px solid #CE1141;
+  border-bottom: 3px solid #D4AF37;
   padding: 12px 20px;
 }
 
@@ -57,7 +57,7 @@
 }
 
 .legacy-root .navbar .nav-link:hover, .legacy-root .navbar .nav-link.active {
-  color: #CE1141 !important;
+  color: #D4AF37 !important;
 }
 
 .legacy-root .navbar img {
@@ -79,17 +79,17 @@
 
 .legacy-root .nav-container { width: 100%; }
 .legacy-root .bg-bulls-dark { background-color: #111111 !important; }
-.legacy-root .text-bulls-red { color: #CE1141 !important; }
+.legacy-root .text-bulls-red { color: #D4AF37 !important; }
 
 .legacy-root .btn-bulls {
-  background-color: #CE1141;
+  background-color: #D4AF37;
   color: white;
   border: none;
   transition: background-color 0.2s ease-in-out;
 }
 
 .legacy-root .btn-bulls:hover {
-  background-color: #a00d32;
+  background-color: #9a7400;
   color: white;
 }
 
@@ -103,7 +103,7 @@
 }
 
 .legacy-root .titulo-tienda h1 {
-  color: #FF0033;
+  color: #D4AF37;
   font-style: italic;
   font-weight: 900;
   font-size: 2.5rem;
@@ -138,6 +138,13 @@
   display: flex;
   width: max-content;
   animation: scrollInfinito 25s linear infinite;
+}
+
+.legacy-root .carousel-sequence,
+.legacy-root .carousel-image-set {
+  display: flex;
+  width: max-content;
+  flex-shrink: 0;
 }
 
 .legacy-root .carousel-track img {
@@ -186,8 +193,8 @@
 
 .legacy-root .card:hover { 
   transform: translateY(-8px); 
-  border-color: #FF0033; 
-  box-shadow: 0 15px 35px rgba(255, 0, 51, 0.3);
+  border-color: #D4AF37; 
+  box-shadow: 0 15px 35px rgba(212, 175, 55, 0.3);
 }
 
 .legacy-root .brand-card {
@@ -197,7 +204,7 @@
 
 .legacy-root .brand-card:hover {
   transform: translateY(-5px);
-  border-color: #CE1141;
+  border-color: #D4AF37;
 }
 
 .legacy-root .brand-card img {
@@ -245,6 +252,18 @@
   filter: drop-shadow(0px 10px 12px rgba(0, 0, 0, 0.85));
 }
 
+.legacy-root .card[data-category*="arabe"] .slide img,
+.legacy-root .card[data-category*="disenador"] .slide img,
+.legacy-root .card[data-category*="nicho"] .slide img {
+  transform: none;
+}
+
+.legacy-root .infinite-carousel[data-category*="arabe"] .carousel-track img,
+.legacy-root .infinite-carousel[data-category*="disenador"] .carousel-track img,
+.legacy-root .infinite-carousel[data-category*="nicho"] .carousel-track img {
+  background: transparent;
+}
+
 /* FLECHAS DE NAVEGACIÓN */
 .legacy-root .nav { 
   position: absolute; 
@@ -269,7 +288,7 @@
   transition: background 0.3s ease;
 }
 
-.legacy-root .nav label:hover { background: #FF0033; }
+.legacy-root .nav label:hover { background: #D4AF37; }
 
 /* LÓGICA DEL CARRUSEL INTERNO */
 .legacy-root .r-1:checked ~ .slider .img-1 { opacity: 1; }
@@ -310,7 +329,7 @@
 }
 
 .legacy-root .price { 
-  color: #FF0033; 
+  color: #D4AF37; 
   font-weight: bold; 
   font-size: 1.3rem; 
   margin-top: auto;
@@ -326,8 +345,8 @@
   width: 100%;
   padding: 14px 0;
   background-color: #111111;
-  color: #FF0033 !important;
-  border: 2px solid #FF0033;
+  color: #D4AF37 !important;
+  border: 2px solid #D4AF37;
   border-radius: 25px;
   font-weight: bold;
   font-size: 0.95rem;
@@ -337,9 +356,9 @@
 }
 
 .legacy-root .btn-buy:hover {
-  background-color: #FF0033;
+  background-color: #D4AF37;
   color: #ffffff !important;
-  box-shadow: 0 5px 15px rgba(255, 0, 51, 0.4);
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
 }
 
 /* ==========================================
@@ -368,7 +387,7 @@
   position: absolute;
   top: 15px;
   right: 15px;
-  background-color: #FF0033;
+  background-color: #D4AF37;
   color: white;
   padding: 5px 12px;
   border-radius: 8px;
@@ -455,7 +474,7 @@
 }
 
 .legacy-root .form-group input:focus {
-  border-color: #FF0033;
+  border-color: #D4AF37;
 }
 
 .legacy-root .size-picker {
@@ -488,15 +507,15 @@
 }
 
 .legacy-root .size-picker label:hover {
-  border-color: #FF0033;
-  color: #FF0033;
+  border-color: #D4AF37;
+  color: #D4AF37;
 }
 
 .legacy-root .size-picker input[type="radio"]:checked + label {
-  background-color: #FF0033;
-  border-color: #FF0033;
+  background-color: #D4AF37;
+  border-color: #D4AF37;
   color: #ffffff;
-  box-shadow: 0 0 10px rgba(255, 0, 51, 0.5);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
 }
 
 .legacy-root .btn-back {
@@ -523,7 +542,7 @@
    ========================================== */
 .legacy-root .footer-sneakers {
   background-color: #0c0c0c;
-  border-top: 3px solid #FF0033;
+  border-top: 3px solid #D4AF37;
   padding-top: 50px;
   margin-top: auto;
   position: relative;
@@ -550,7 +569,7 @@
 }
 
 .legacy-root .footer-brand span {
-  color: #FF0033;
+  color: #D4AF37;
 }
 
 .legacy-root .footer-title {
@@ -589,7 +608,7 @@
 }
 
 .legacy-root .footer-links a:hover {
-  color: #FF0033;
+  color: #D4AF37;
   padding-left: 5px;
 }
 
@@ -615,8 +634,8 @@
 }
 
 .legacy-root .social-links a:hover {
-  background-color: #FF0033;
-  border-color: #FF0033;
+  background-color: #D4AF37;
+  border-color: #D4AF37;
   transform: translateY(-3px);
 }
 
@@ -638,11 +657,11 @@
 }
 
 .legacy-root .footer-newsletter input:focus {
-  border-color: #FF0033;
+  border-color: #D4AF37;
 }
 
 .legacy-root .footer-newsletter button {
-  background-color: #FF0033;
+  background-color: #D4AF37;
   color: #ffffff;
   border: none;
   padding: 0 16px;
@@ -653,7 +672,7 @@
 }
 
 .legacy-root .footer-newsletter button:hover {
-  background-color: #a00d32;
+  background-color: #9a7400;
 }
 
 .legacy-root .footer-bottom {
@@ -726,11 +745,11 @@
 .legacy-root .site-navbar-menu a:hover,
 .legacy-root .site-navbar-menu a.active,
 .legacy-root .site-navbar-account button:hover {
-    color: #ff3333;
+    color: #d4af37;
 }
 
 .legacy-root .site-navbar-menu a.active {
-    border-bottom: 2px solid #ff3333;
+    border-bottom: 2px solid #d4af37;
     padding-bottom: 4px;
 }
 

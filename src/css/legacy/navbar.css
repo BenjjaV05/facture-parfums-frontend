@@ -54,11 +54,11 @@
 .site-navbar-menu a:hover,
 .site-navbar-menu a.active,
 .site-navbar-account button:hover {
-    color: #ff3333;
+    color: #d4af37;
 }
 
 .site-navbar-menu a.active {
-    border-bottom: 2px solid #ff3333;
+    border-bottom: 2px solid #d4af37;
     padding-bottom: 4px;
 }
 

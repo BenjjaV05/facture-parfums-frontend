@@ -9,7 +9,7 @@
   width: min(440px, calc(100% - 24px));
   padding: 12px 14px;
   border: 1px solid #393939;
-  border-left: 4px solid #ff0033;
+  border-left: 4px solid #d4af37;
   border-radius: 4px;
   background: #111;
   color: #fff;
@@ -53,7 +53,7 @@
 .legacy-root.legacy-page-about,
 .legacy-root.legacy-page-blog,
 .legacy-root.legacy-page-contact {
-  background: linear-gradient(135deg, #000 0%, #000 50%, #ff0033 50%, #ff0033 100%) fixed !important;
+  background: linear-gradient(135deg, #000 0%, #000 50%, #d4af37 50%, #d4af37 100%) fixed !important;
   color: #fff;
 }
 .legacy-root.legacy-page-payment > main {
@@ -64,17 +64,17 @@
 }
 
 .legacy-root.legacy-page-register {
-  background: linear-gradient(to bottom, #ff0033 0%, #ff0033 50%, #000 50%, #000 100%) fixed !important;
+  background: linear-gradient(to bottom, #d4af37 0%, #d4af37 50%, #000 50%, #000 100%) fixed !important;
   color: #fff;
 }
 
 .legacy-root.legacy-page-login {
-  background: linear-gradient(135deg, #000 0%, #000 60%, #ff0033 60%, #ff0033 100%) fixed !important;
+  background: linear-gradient(135deg, #000 0%, #000 60%, #d4af37 60%, #d4af37 100%) fixed !important;
   color: #fff;
 }
 
 .legacy-root.legacy-page-product {
-  background: linear-gradient(108deg, #26272b 62%, #ea3b47 62.1%) fixed !important;
+  background: linear-gradient(108deg, #26272b 62%, #d4af37 62.1%) fixed !important;
   color: #fff;
 }
 

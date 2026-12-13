@@ -104,13 +104,13 @@ export function RegisterPage({ submitRegistration, busy, navigate }) {
         <div className="field-group"><label htmlFor="direccion">DIRECCIÓN</label><input name="address" type="text" id="direccion" className="custom-input" placeholder="Ej. Av. Siempre Viva 123" required /></div>
         <div className="row-selects">
           <div className="select-box custom-select-wrapper">
-            <button type="button" className="btn-red-select" aria-expanded={openMenu === 'region'} onClick={() => setOpenMenu(openMenu === 'region' ? '' : 'region')}>{selectedRegion?.nombre || '-- Seleccione la región --'}</button>
-            <div className={`custom-options-menu ${openMenu === 'region' ? 'show' : ''}`}>{regions.regiones.map((region) => <button type="button" className="custom-option" key={region.id} onClick={() => { setSelectedRegion(region); setSelectedCommune(''); setOpenMenu('') }}>{region.nombre}</button>)}</div>
+            <button type="button" className={`btn-red-select${selectedRegion ? ' is-selected' : ''}`} aria-expanded={openMenu === 'region'} onClick={() => setOpenMenu(openMenu === 'region' ? '' : 'region')}>{selectedRegion?.nombre || '-- Seleccione la región --'}</button>
+            <div className={`custom-options-menu ${openMenu === 'region' ? 'show' : ''}`}>{regions.regiones.map((region) => <button type="button" className={`custom-option${selectedRegion?.id === region.id ? ' is-selected' : ''}`} aria-pressed={selectedRegion?.id === region.id} key={region.id} onClick={() => { setSelectedRegion(region); setSelectedCommune(''); setOpenMenu('') }}>{region.nombre}</button>)}</div>
             <input type="hidden" name="region" value={selectedRegion?.id || ''} required />
           </div>
           <div className="select-box custom-select-wrapper">
-            <button type="button" className="btn-red-select" aria-expanded={openMenu === 'commune'} disabled={!selectedRegion} onClick={() => setOpenMenu(openMenu === 'commune' ? '' : 'commune')}>{selectedCommune || '-- Seleccione la comuna --'}</button>
-            <div className={`custom-options-menu ${openMenu === 'commune' ? 'show' : ''}`}>{communes.map((commune) => <button type="button" className="custom-option" key={commune} onClick={() => { setSelectedCommune(commune); setOpenMenu('') }}>{commune}</button>)}</div>
+            <button type="button" className={`btn-red-select${selectedCommune ? ' is-selected' : ''}`} aria-expanded={openMenu === 'commune'} disabled={!selectedRegion} onClick={() => setOpenMenu(openMenu === 'commune' ? '' : 'commune')}>{selectedCommune || '-- Seleccione la comuna --'}</button>
+            <div className={`custom-options-menu ${openMenu === 'commune' ? 'show' : ''}`}>{communes.map((commune) => <button type="button" className={`custom-option${selectedCommune === commune ? ' is-selected' : ''}`} aria-pressed={selectedCommune === commune} key={commune} onClick={() => { setSelectedCommune(commune); setOpenMenu('') }}>{commune}</button>)}</div>
             <input type="hidden" name="commune" value={selectedCommune.toLowerCase().replace(/\s+/g, '-')} required />
           </div>
         </div>

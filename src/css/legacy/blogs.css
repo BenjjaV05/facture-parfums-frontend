@@ -12,8 +12,8 @@
 /* Agrega esto al principio de css/blogs.css */
 /* Agrega esto al inicio de css/blogs.css */
 body {
-    background: linear-gradient(135deg, #000000 0%, #000000 50%, #FF0033 50%, #FF0033 100%) !important;
-    background-image: linear-gradient(135deg, #000000 0%, #000000 50%, #FF0033 50%, #FF0033 100%) !important;
+    background: linear-gradient(135deg, #000000 0%, #000000 50%, #D4AF37 50%, #D4AF37 100%) !important;
+    background-image: linear-gradient(135deg, #000000 0%, #000000 50%, #D4AF37 50%, #D4AF37 100%) !important;
     background-attachment: fixed !important;
     min-height: 100vh;
     color: #ffffff;
@@ -21,7 +21,7 @@ body {
     padding: 0;
 }
 :root {
-  --bulls-red: #FF0033;
+  --bulls-red: #D4AF37;
   --dark-bg: #111111;
   --darker-border: #222222;
   --text-light: #ffffff;
@@ -79,7 +79,7 @@ body {
 .news-card:hover {
   transform: translateY(-5px);
   border-color: var(--bulls-red);
-  box-shadow: 0 15px 40px rgba(255, 0, 51, 0.15);
+  box-shadow: 0 15px 40px rgba(212, 175, 55, 0.15);
 }
 
 /* Contenedor de la Imagen (Izquierda) */
@@ -207,7 +207,7 @@ body {
 }
 
 .error-box {
-  background-color: rgba(255, 0, 51, 0.1);
+  background-color: rgba(212, 175, 55, 0.1);
   border: 1px solid var(--bulls-red);
   padding: 30px;
   border-radius: 12px;
@@ -282,7 +282,7 @@ body {
 }
 
 .blog-back-link:hover {
-  color: #ff0033;
+  color: #d4af37;
 }
 
 .blog-detail-hero {

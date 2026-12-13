@@ -24,7 +24,7 @@ export function SiteHeader({ session, cartCount, navigate, logout, path = '/' })
   return (
     <nav id="site-navbar" className="site-navbar">
       <div className="site-navbar-inner">
-        <a className="site-navbar-brand" href="/" onClick={(event) => { event.preventDefault(); navigate('/') }}><img src={getImage('logo/logoFinal.jpg')} alt="Facture Sneakers" /></a>
+        <a className="site-navbar-brand" href="/" onClick={(event) => { event.preventDefault(); navigate('/') }}><img src= 'https://w7.pngwing.com/pngs/929/745/png-transparent-versace-logo-versace-logo-valentino-spa-fashion-design-italian-fashion-gucci-miscellaneous-fashion-glasses-thumbnail.png' alt="Facture Sneakers" /></a>
         <button className="site-navbar-toggle" type="button" aria-controls="site-navbar-menu" aria-expanded={menuOpen} aria-label="Abrir menú" onClick={() => setMenuOpen((open) => !open)}><span /><span /><span /></button>
         <div id="site-navbar-menu" className={`site-navbar-menu ${menuOpen ? 'is-open' : ''}`}>
           {isAdmin ? <>
@@ -55,7 +55,7 @@ export function SiteFooter({ navigate }) {
   return (
     <footer className="footer-sneakers">
       <div className="footer-container">
-        <div className="footer-col"><h3 className="footer-brand">FACTURE <span>SNEAKERS</span></h3><p className="footer-text">La tienda definitiva de cultura urbana, ediciones limitadas y el mejor estilo streetwear.</p><div className="social-links"><a href="#instagram" aria-label="Instagram">IG</a><a href="#tiktok" aria-label="TikTok">TK</a><a href="#x" aria-label="X (Twitter)">X</a><a href="#youtube" aria-label="YouTube">YT</a></div></div>
+        <div className="footer-col"><h3 className="footer-brand">FACTURE <span> PARFUMS</span></h3><p className="footer-text">La tienda definitiva de cultura urbana, ediciones limitadas y el mejor estilo streetwear.</p><div className="social-links"><a href="#instagram" aria-label="Instagram">IG</a><a href="#tiktok" aria-label="TikTok">TK</a><a href="#x" aria-label="X (Twitter)">X</a><a href="#youtube" aria-label="YouTube">YT</a></div></div>
         <div className="footer-col"><h4 className="footer-title">NAVEGACIÓN</h4><ul className="footer-links"><li><a href="/" onClick={go('/')}>Inicio</a></li><li><a href="/marcas" onClick={go('/marcas')}>Marcas</a></li><li><a href="/blogs" onClick={go('/blogs')}>Blogs</a></li></ul></div>
         <div className="footer-col"><h4 className="footer-title">AYUDA</h4><ul className="footer-links"><li><a href="/contacto" onClick={go('/contacto')}>Contacto</a></li><li><a href="/nosotros" onClick={go('/nosotros')}>Nosotros</a></li></ul></div>
         <div className="footer-col"><h4 className="footer-title">ÚNETE AL CLUB</h4><p className="footer-text">Recibe alertas de drops exclusivos y descuentos.</p><form className="footer-newsletter" onSubmit={(event) => event.preventDefault()}><input type="email" placeholder="Tu correo electrónico" aria-label="Correo electrónico" required /><button type="submit" aria-label="Suscribirse">→</button></form></div>

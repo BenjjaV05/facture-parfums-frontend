@@ -10,7 +10,7 @@
 
 .legacy-page-product {
     /* Fondo diagonal cortado (Gris Oscuro a Rojo Vibrante) */
-    background: linear-gradient(108deg, #26272b 62%, #ea3b47 62.1%);
+    background: linear-gradient(108deg, #26272b 62%, #d4af37 62.1%);
     background-attachment: fixed;
     color: #ffffff;
     min-height: 100vh;
@@ -57,7 +57,7 @@
 }
 
 .legacy-page-product .cart-section:hover {
-    color: #ea3b47;
+    color: #d4af37;
 }
 
 /* ==========================================
@@ -158,7 +158,7 @@
 /* 5. Botón de Compra */
 .legacy-page-product .btn-buy {
     order: 4;
-    background-color: #ea3b47;
+    background-color: #d4af37;
     color: #ffffff !important;
     text-transform: uppercase;
     text-decoration: none;
@@ -173,7 +173,7 @@
 }
 
 .legacy-page-product .btn-buy:hover {
-    background-color: #d82b36;
+    background-color: #d4af37;
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(234, 59, 71, 0.5);
     color: white;
@@ -189,6 +189,7 @@
 .legacy-page-product .product-display {
     width: 45% !important;
     max-width: 500px !important;
+    aspect-ratio: 1 / 1;
     min-height: 450px !important;
     position: relative;
     display: flex;
@@ -227,14 +228,17 @@
 .legacy-page-product .main-shoe-img {
     position: relative !important;
     z-index: 2 !important;
-    width: min(100%, 620px) !important;
-    max-width: 620px !important;
-    height: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    max-height: 390px !important;
     margin: 0 !important;
     display: block;
+    object-fit: contain;
+    object-position: center;
     
-    /* Alineación perfecta al centro, con rotación suave */
-    transform: rotate(-10deg) translate(0, 0) !important; 
+    /* Mantiene la orientación original del producto */
+    transform: none !important;
     filter: drop-shadow(0 20px 15px rgba(0, 0, 0, 0.8)) !important;
     pointer-events: none !important;
 }

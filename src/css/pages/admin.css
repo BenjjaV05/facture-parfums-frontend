@@ -3,7 +3,7 @@
   Estilo del panel administrativo para gestión de productos y usuarios.
   Define la estructura general, paneles, formularios, tablas y botones del backend.
 */
-.legacy-page-admin { --admin-red: #e51c3e; --admin-red-dark: #a50f2a; --admin-ink: #121212; --admin-muted: #6f6f6f; --admin-line: #dedede; --admin-surface: #fff; --admin-bg: #f2f1ee; }
+.legacy-page-admin { --admin-red: #d4af37; --admin-red-dark: #9a7400; --admin-ink: #121212; --admin-muted: #6f6f6f; --admin-line: #dedede; --admin-surface: #fff; --admin-bg: #f2f1ee; }
 .legacy-page-admin * { box-sizing: border-box; }
 .legacy-page-admin { margin: 0; color: var(--admin-ink); background: var(--admin-bg); font-family: Arial, sans-serif; overflow-x: hidden; }
 .legacy-page-admin .admin-page { max-width: 1440px; margin: 0 auto; padding: 54px 5vw 80px; }
@@ -32,11 +32,11 @@
 .legacy-page-admin label span { color: var(--admin-red); }
 .legacy-page-admin input, .legacy-page-admin select, .legacy-page-admin textarea { width: 100%; padding: 12px 13px; border: 1px solid #c7c7c7; border-radius: 0; background: #fff; color: var(--admin-ink); font: inherit; }
 .legacy-page-admin textarea { resize: vertical; }
-.legacy-page-admin input:focus, .legacy-page-admin select:focus, .legacy-page-admin textarea:focus { outline: 2px solid rgba(229, 28, 62, .25); border-color: var(--admin-red); }
+.legacy-page-admin input:focus, .legacy-page-admin select:focus, .legacy-page-admin textarea:focus { outline: 2px solid rgba(212, 175, 55, .25); border-color: var(--admin-red); }
 .legacy-page-admin .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .legacy-page-admin .location-row { margin-top: 4px; }
 .legacy-page-admin .location-select { border-color: var(--admin-red); background: var(--admin-red); color: #fff; font-weight: 700; }
-.legacy-page-admin .location-select:focus { outline: 2px solid rgba(229, 28, 62, .35); border-color: var(--admin-red-dark); }
+.legacy-page-admin .location-select:focus { outline: 2px solid rgba(212, 175, 55, .35); border-color: var(--admin-red-dark); }
 .legacy-page-admin .location-select option { background: #fff; color: var(--admin-ink); font-weight: 400; }
 .legacy-page-admin .sizes-heading { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin-top: 20px; }
 .legacy-page-admin .sizes-label { margin: 0 0 5px; }

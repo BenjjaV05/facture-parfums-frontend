@@ -7,7 +7,7 @@
 
 /* FONDO DIVIDIDO EN DIAGONAL (MITAD NEGRO Y MITAD ROJO) */
 .legacy-page-contact {
-    background: linear-gradient(135deg, #000000 0%, #000000 50%, #FF0033 50%, #FF0033 100%) !important;
+    background: linear-gradient(135deg, #000000 0%, #000000 50%, #D4AF37 50%, #D4AF37 100%) !important;
     background-attachment: fixed !important;
     min-height: 100vh;
     color: #ffffff;
@@ -61,7 +61,7 @@
 
 .legacy-page-contact .nav-links a:hover,
 .legacy-page-contact .nav-links a.active {
-    color: #FF0033;
+    color: #D4AF37;
     font-weight: bold;
 }
 
@@ -96,18 +96,21 @@
 .legacy-page-contact .brand-logo-box {
     width: 100%;
     max-width: 140px;
+    aspect-ratio: 1;
     margin: 0 auto 15px auto;
-    display: block;
-    background: transparent;
-    border: none;
+    display: grid;
+    place-items: center;
+    padding: 8px;
+    background: #ffffff;
+    border: 1px solid rgba(212, 175, 55, 0.65);
+    border-radius: 12px;
 }
 
 .legacy-page-contact .brand-logo-img {
     width: 100%;
-    height: auto;
+    height: 100%;
     display: block;
     object-fit: contain;
-    filter: brightness(0) invert(1);
 }
 
 .legacy-page-contact .brand-name {
@@ -137,7 +140,7 @@
     font-style: italic;
     text-transform: uppercase;
     margin-bottom: 25px;
-    border-bottom: 2px solid #FF0033;
+    border-bottom: 2px solid #D4AF37;
     padding-bottom: 8px;
 }
 
@@ -189,7 +192,7 @@
 .legacy-page-contact input[type="submit"] {
     width: 100% !important;
     padding: 14px 0 !important;
-    background-color: #FF0033 !important;
+    background-color: #D4AF37 !important;
     color: #ffffff !important;
     border: none !important;
     border-radius: 25px !important;

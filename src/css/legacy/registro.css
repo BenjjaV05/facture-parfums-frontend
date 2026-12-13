@@ -12,7 +12,7 @@
 
 /* FONDO DIVIDIDO: ROJO ARRIBA (50%) Y NEGRO ABAJO (50%) */
 body {
-    background: linear-gradient(to bottom, #FF0033 0%, #FF0033 50%, #000000 50%, #000000 100%);
+    background: linear-gradient(to bottom, #D4AF37 0%, #D4AF37 50%, #000000 50%, #000000 100%);
     background-attachment: fixed;
     min-height: 100vh;
 }
@@ -44,7 +44,7 @@ body {
     font-style: italic;
     text-transform: uppercase;
     margin-bottom: 25px;
-    border-bottom: 2px solid #FF0033;
+    border-bottom: 2px solid #D4AF37;
     padding-bottom: 8px;
 }
 
@@ -75,7 +75,7 @@ body {
 }
 
 .custom-input:focus {
-    border-color: #FF0033;
+    border-color: #D4AF37;
 }
 
 /* DISTRIBUCIÓN DE REGIÓN Y COMUNA LADO A LADO */
@@ -97,7 +97,7 @@ body {
 
 .btn-red-select {
     width: 100%;
-    background-color: #FF0033;
+    background-color: #D4AF37;
     color: #ffffff;
     font-weight: bold;
     font-size: 0.85rem;
@@ -113,7 +113,7 @@ body {
 }
 
 .btn-red-select:hover {
-    background-color: #cc0029;
+    background-color: #b8860b;
 }
 
 .btn-red-select:disabled {
@@ -137,7 +137,7 @@ body {
     left: 0;
     width: 100%;
     background-color: #141414;
-    border: 2px solid #FF0033;
+    border: 2px solid #D4AF37;
     border-radius: 8px;
     max-height: 170px; /* Limita la altura de las opciones */
     overflow-y: auto;
@@ -163,7 +163,7 @@ body {
 }
 
 .custom-option:hover {
-    background-color: #FF0033;
+    background-color: #D4AF37;
     color: #ffffff;
 }
 
@@ -177,18 +177,18 @@ body {
 }
 
 .custom-options-menu::-webkit-scrollbar-thumb {
-    background: #FF0033;
+    background: #D4AF37;
     border-radius: 4px;
 }
 
 .custom-options-menu::-webkit-scrollbar-thumb:hover {
-    background: #cc0029;
+    background: #b8860b;
 }
 
 /* BOTÓN REGISTRAR ROJO */
 .btn-red-submit {
     width: 100%;
-    background-color: #FF0033;
+    background-color: #D4AF37;
     color: #ffffff;
     border: none;
     padding: 14px 0;
@@ -202,7 +202,7 @@ body {
 }
 
 .btn-red-submit:hover {
-    background-color: #cc0029;
+    background-color: #b8860b;
     transform: translateY(-2px);
 }
 
@@ -243,7 +243,7 @@ body {
 }
 
 .right-side {
-    background-color: #FF0033;
+    background-color: #D4AF37;
 }
 
 .content-card {
@@ -263,7 +263,7 @@ body {
     font-style: italic;
     text-transform: uppercase;
     margin-bottom: 15px;
-    border-bottom: 2px solid #FF0033;
+    border-bottom: 2px solid #D4AF37;
     padding-bottom: 8px;
 }
 

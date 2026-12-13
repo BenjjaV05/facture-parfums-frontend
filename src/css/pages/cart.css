@@ -32,7 +32,7 @@
 
 .legacy-page-cart .eyebrow {
     margin: 0 0 8px;
-    color: #ff3333;
+    color: #d4af37;
     font-size: 0.75rem;
     font-weight: bold;
     letter-spacing: 2px;
@@ -48,8 +48,8 @@
 .legacy-page-cart .continue-shopping {
     min-height: 42px;
     padding: 0 18px;
-    border: 1px solid #ff3333;
-    background: #ff3333;
+    border: 1px solid #d4af37;
+    background: #d4af37;
     color: #fff;
     cursor: pointer;
     display: inline-flex;
@@ -62,8 +62,8 @@
 }
 
 .legacy-page-cart .continue-shopping:hover {
-    border-color: #e32636;
-    background: #e32636;
+    border-color: #d4af37;
+    background: #d4af37;
 }
 
 .legacy-page-cart .cart-layout {
@@ -141,8 +141,8 @@
 .legacy-page-cart .remove-item:hover,
 .legacy-page-cart .empty-cart:hover,
 .legacy-page-cart .pay-cart:hover {
-    border-color: #ff3333;
-    color: #ff3333;
+    border-color: #d4af37;
+    color: #d4af37;
 }
 
 .legacy-page-cart .quantity-value {
@@ -189,7 +189,7 @@
 }
 
 .legacy-page-cart .summary-total {
-    color: #ff3333;
+    color: #d4af37;
     font-size: 1.2rem;
     font-weight: bold;
 }
@@ -205,8 +205,8 @@
     width: 100%;
     margin-top: 18px;
     padding: 12px;
-    background: #ff3333;
-    border-color: #ff3333;
+    background: #d4af37;
+    border-color: #d4af37;
     text-transform: uppercase;
 }
 

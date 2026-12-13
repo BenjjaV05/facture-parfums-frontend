@@ -9,7 +9,8 @@ describe('MarketingPages', () => {
     expect(screen.getByRole('heading', { name: 'SOBRE NOSOTROS' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'NUESTRA MISIÓN' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'NUESTRA VISIÓN' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Facture Sneakers' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'FACTURE PARFUMS' })).toBeInTheDocument()
+    expect(screen.getByRole('img', { name: 'Logo Versace' })).toBeVisible()
   })
 
   it('(Blogs) Muestra el encabezado y las entradas disponibles del diario', async () => {

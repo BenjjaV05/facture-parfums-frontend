@@ -12,7 +12,7 @@
 
 /* FONDO DIVIDIDO EN DIAGONAL (FORZADO) */
 html, body {
-    background: linear-gradient(135deg, #000000 0%, #000000 50%, #FF0033 50%, #FF0033 100%) !important;
+    background: linear-gradient(135deg, #000000 0%, #000000 50%, #D4AF37 50%, #D4AF37 100%) !important;
     background-attachment: fixed !important;
     background-size: cover !important;
     min-height: 100vh;
@@ -76,7 +76,7 @@ canvas,
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: #FF0033;
+    color: #D4AF37;
     font-weight: bold;
 }
 
@@ -152,7 +152,7 @@ canvas,
     font-style: italic;
     text-transform: uppercase;
     margin-bottom: 25px;
-    border-bottom: 2px solid #FF0033;
+    border-bottom: 2px solid #D4AF37;
     padding-bottom: 8px;
 }
 
@@ -164,7 +164,7 @@ canvas,
 }
 
 .subtitle-red {
-    color: #FF0033;
+    color: #D4AF37;
     font-size: 1.1rem;
     font-weight: bold;
     text-transform: uppercase;

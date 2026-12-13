@@ -49,6 +49,22 @@ describe('AccountPages', () => {
     expect(screen.getByRole('button', { name: 'REGISTRAR' })).toBeInTheDocument()
   })
 
+  it('(Registro) Marca en dorado la región y comuna seleccionadas', () => {
+    const { container } = render(<RegisterPage submitRegistration={vi.fn()} busy={false} navigate={vi.fn()} />)
+    const regionPicker = screen.getByRole('button', { name: '-- Seleccione la región --' })
+    fireEvent.click(regionPicker)
+    fireEvent.click(screen.getByRole('button', { name: 'Región de Arica y Parinacota' }))
+
+    expect(regionPicker).toHaveClass('is-selected')
+    const communePicker = screen.getByRole('button', { name: '-- Seleccione la comuna --' })
+    fireEvent.click(communePicker)
+    fireEvent.click(screen.getByRole('button', { name: 'Arica' }))
+
+    expect(communePicker).toHaveClass('is-selected')
+    fireEvent.click(communePicker)
+    expect(container.querySelector('.custom-options-menu.show .custom-option.is-selected')).toHaveTextContent('Arica')
+  })
+
   it('(Registro) Valida dominio, confirmaciones y largo de contraseña mientras se escribe', () => {
     render(<RegisterPage submitRegistration={vi.fn()} busy={false} navigate={vi.fn()} />)
 

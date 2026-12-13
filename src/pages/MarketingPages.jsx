@@ -51,9 +51,9 @@ function DragonScene() {
   return <div className="dragon-container" aria-hidden="true">
     <svg ref={svgRef} viewBox={`0 0 ${window.innerWidth} ${window.innerHeight}`} preserveAspectRatio="none">
       <defs>
-        <g id="head" transform="matrix(1, 0, 0, 1, 0, 0)"><path style={{ fill: '#111', stroke: '#FF0033', strokeWidth: '1px' }} d="M-13.4-9.5c0,0-5.8,5.4-5.8,9.5s5.8,9.5,5.8,9.5l8.7-3.1l6.1,3.1c0,0,4.2-6.5,4.2-9.5 s-4.2-9.5-4.2-9.5l-6.1,3.1L-13.4-9.5z" /><circle cx="-11" cy="-4" r="1.5" fill="#FF0033" /><circle cx="-11" cy="4" r="1.5" fill="#FF0033" /></g>
+        <g id="head" transform="matrix(1, 0, 0, 1, 0, 0)"><path style={{ fill: '#111', stroke: '#D4AF37', strokeWidth: '1px' }} d="M-13.4-9.5c0,0-5.8,5.4-5.8,9.5s5.8,9.5,5.8,9.5l8.7-3.1l6.1,3.1c0,0,4.2-6.5,4.2-9.5 s-4.2-9.5-4.2-9.5l-6.1,3.1L-13.4-9.5z" /><circle cx="-11" cy="-4" r="1.5" fill="#D4AF37" /><circle cx="-11" cy="4" r="1.5" fill="#D4AF37" /></g>
         <g id="aleta"><path style={{ fill: 'url(#linearGradient_1)' }} d="M0,0 c10,-15 30,-20 50,-10 c-15,-5 -35,-2 -50,10 Z" /><path style={{ fill: 'url(#linearGradient_1)' }} d="M0,0 c10,15 30,20 50,10 c-15,5 -35,2 -50,-10 Z" /></g>
-        <linearGradient id="linearGradient_1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100%" y2="0"><stop offset="0" style={{ stopColor: '#FF0033', stopOpacity: 0.8 }} /><stop offset="1" style={{ stopColor: '#000000', stopOpacity: 0 }} /></linearGradient>
+        <linearGradient id="linearGradient_1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100%" y2="0"><stop offset="0" style={{ stopColor: '#D4AF37', stopOpacity: 0.8 }} /><stop offset="1" style={{ stopColor: '#000000', stopOpacity: 0 }} /></linearGradient>
       </defs>
       <g id="scene">{Array.from({ length: 50 }, (_, index) => <use key={index} href={index === 0 ? '#head' : '#aleta'} />)}</g>
     </svg>
@@ -65,8 +65,8 @@ export function HomePage({ navigate }) {
     <>
       <DragonScene />
       <main className="hero-overlay"><div className="hero-content">
-        <h1 className="brand-title">FACTURE SNEAKERS</h1>
-        <p className="brand-description">Tu tienda urbana de confianza. Descubre las zapatillas más exclusivas, lanzamientos limitados y el mejor estilo streetwear en un solo lugar.</p>
+        <h1 className="brand-title">FACTURE PARFUMS</h1>
+        <p className="brand-description">Tu tienda de perfumes favoritas en donde encontraras perfumes de la categoria ARABES, DE DISEÑADOR Y NICHOS al mejor precio del mercado.</p>
         <div className="button-group"><a href="/marcas" className="btn btn-red" onClick={(event) => { event.preventDefault(); navigate('/marcas') }}>Ver Productos</a><a href="/acceso" className="btn btn-red-outline" onClick={(event) => { event.preventDefault(); navigate('/acceso') }}>Iniciar Sesión</a></div>
       </div></main>
     </>
@@ -138,12 +138,12 @@ export function BrandsPage({ navigate, products }) {
 
 export function AboutPage({ navigate }) {
   return <main className="main-wrapper">
-    <div className="brand-header"><div className="brand-logo-box"><img src={getImage('logo/lgo.png')} alt="Logo Facture Sneakers" className="brand-logo-img" /></div><h1 className="brand-name">Facture Sneakers</h1></div>
+    <div className="brand-header"><div className="brand-logo-box"><img src="https://w7.pngwing.com/pngs/929/745/png-transparent-versace-logo-versace-logo-valentino-spa-fashion-design-italian-fashion-gucci-miscellaneous-fashion-glasses-thumbnail.png" alt="Logo Versace" className="brand-logo-img" /></div><h1 className="brand-name"> FACTURE PARFUMS </h1></div>
     <section className="custom-card">
       <h2 className="form-title">SOBRE NOSOTROS</h2>
-      <p className="about-text">Somos una tienda dedicada a ofrecer las mejores marcas, modelos exclusivos y tendencias urbanas, mundo Sports y mundo del apartado Jordan del mercado. Nuestra pasión por la calidad y el diseño nos mueve a brindar una experiencia única en cada compra.</p>
+      <p className="about-text">Somos una tienda dedicada a ofrecer las mejores marcas, perfumes exclusivos y cualquier categoria. Nuestra pasión por la calidad y el diseño nos mueve a brindar una experiencia única en cada compra.</p>
       <h3 className="subtitle-red">NUESTRA MISIÓN</h3><p className="about-text">Conectar a nuestros clientes con productos auténticos, garantizando un servicio de excelencia, rapidez en las entregas y atención personalizada en todo momento.</p>
-      <h3 className="subtitle-red">NUESTRA VISIÓN</h3><p className="about-text">Ser referentes en el sector del calzado, reconocidos por nuestra innovación, variedad de catálogo y compromiso con la comunidad.</p>
+      <h3 className="subtitle-red">NUESTRA VISIÓN</h3><p className="about-text">Ser referentes en el sector de la perfumería, reconocidos por nuestra innovación, variedad de catálogo y compromiso con la comunidad.</p>
       <button className="btn-back" onClick={() => navigate('/marcas')}>← VER PRODUCTOS</button>
     </section>
     <section className="custom-card"><h2 className="form-title">CONOCE A LOS CREADORES</h2><p className="about-text">Página creada por dos personas con la misión de abordar el mundo de las zapatillas más vendidas por categorías.</p><h3 className="subtitle-red">Sebastian Balladares</h3><p className="about-text">Desarrollador Backend</p><h3 className="subtitle-red">Benjamin Vidal</h3><p className="about-text">Desarrollador Front End</p><button className="btn-back" onClick={() => navigate('/marcas')}>← VER PRODUCTOS</button></section>
@@ -165,7 +165,7 @@ export function JournalPage({ navigate }) {
   }, [])
 
   return <>
-    <header className="editorial-header"><h1>THE SNEAKER EDITORIAL</h1><p>Cultura, lanzamientos y la historia detrás de cada par.</p></header>
+    <header className="editorial-header"><h1>THE PARFUMS EDITORIAL</h1><p>Cultura, lanzamientos y la historia de los perfumes.</p></header>
     <section className="editorial-container" id="blogs-container">
       {status === 'loading' && <div className="loading-box text-center"><div className="spinner-border text-bulls-red mb-3" role="status" /><h3>Cargando los últimos artículos...</h3></div>}
       {status === 'error' && <div className="error-box"><h3>Error de conexión</h3><p>No pudimos cargar los artículos. Verifica que el servidor esté activo.</p></div>}

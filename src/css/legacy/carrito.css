@@ -32,7 +32,7 @@ body {
 
 .eyebrow {
     margin: 0 0 8px;
-    color: #ff3333;
+    color: #d4af37;
     font-size: 0.75rem;
     font-weight: bold;
     letter-spacing: 2px;
@@ -54,7 +54,7 @@ h1 {
 }
 
 .continue-shopping:hover {
-    color: #ff3333;
+    color: #d4af37;
 }
 
 .cart-layout {
@@ -132,8 +132,8 @@ h1 {
 .remove-item:hover,
 .empty-cart:hover,
 .pay-cart:hover {
-    border-color: #ff3333;
-    color: #ff3333;
+    border-color: #d4af37;
+    color: #d4af37;
 }
 
 .quantity-value {
@@ -180,7 +180,7 @@ h1 {
 }
 
 .summary-total {
-    color: #ff3333;
+    color: #d4af37;
     font-size: 1.2rem;
     font-weight: bold;
 }
@@ -196,8 +196,8 @@ h1 {
     width: 100%;
     margin-top: 18px;
     padding: 12px;
-    background: #ff3333;
-    border-color: #ff3333;
+    background: #d4af37;
+    border-color: #d4af37;
     text-transform: uppercase;
 }
 

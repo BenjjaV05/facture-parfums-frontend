@@ -226,7 +226,7 @@
 .legacy-page-payment .btn-submit {
     width: 100%;
     padding: 14px;
-    background: linear-gradient(90deg, #9d4edd 0%, #ff006e 100%);
+    background: linear-gradient(90deg, #9d4edd 0%, #d4af37 100%);
     border: none;
     border-radius: 8px;
     color: #ffffff;
@@ -234,10 +234,10 @@
     font-weight: bold;
     cursor: pointer;
     transition: transform 0.2s, box-shadow 0.2s;
-    box-shadow: 0 5px 15px rgba(255, 0, 110, 0.3);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
 }
 
 .legacy-page-payment .btn-submit:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(255, 0, 110, 0.5);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.5);
 }

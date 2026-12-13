@@ -10,7 +10,7 @@ export default function ContactPage({ setNotice }) {
     setNotice({ type: 'success', text: 'Se abrió Gmail con tu mensaje preparado.' })
   }
   return <main className="main-wrapper">
-    <div className="brand-header"><div className="brand-logo-box"><img src={getImage('logo/lgo.png')} alt="Logo Facture Sneakers" className="brand-logo-img" /></div><h1 className="brand-name">FACTURE SNEAKERS</h1></div>
+    <div className="brand-header"><div className="brand-logo-box"><img src="https://w7.pngwing.com/pngs/929/745/png-transparent-versace-logo-versace-logo-valentino-spa-fashion-design-italian-fashion-gucci-miscellaneous-fashion-glasses-thumbnail.png" alt="Perfume Versace" className="brand-logo-img" /></div><h1 className="brand-name">FACTURE PARFUMS</h1></div>
     <section className="custom-card"><h2 className="form-title">FORMULARIO DE CONTACTOS</h2>
       <form id="form-contacto" onSubmit={sendMessage}>
         <div className="field-group"><label htmlFor="contact-name">NOMBRE COMPLETO</label><input name="name" id="contact-name" type="text" className="custom-input" placeholder="Tu nombre completo" required /></div>

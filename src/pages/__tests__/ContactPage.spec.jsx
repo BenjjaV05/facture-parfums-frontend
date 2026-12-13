@@ -6,6 +6,7 @@ describe('ContactPage', () => {
   it('Muestra controles de entrada y botón de envío en el formulario de contacto', () => {
     render(<ContactPage setNotice={vi.fn()} />)
 
+    expect(screen.getByRole('img', { name: 'Perfume Versace' })).toBeVisible()
     expect(document.querySelector('form')).toBeInTheDocument()
     expect(screen.getByLabelText('NOMBRE COMPLETO')).toBeInTheDocument()
     expect(screen.getByLabelText('CORREO')).toBeInTheDocument()

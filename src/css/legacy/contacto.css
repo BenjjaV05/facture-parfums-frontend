@@ -7,7 +7,7 @@
 
 /* FONDO DIVIDIDO EN DIAGONAL (MITAD NEGRO Y MITAD ROJO) */
 body {
-    background: linear-gradient(135deg, #000000 0%, #000000 50%, #FF0033 50%, #FF0033 100%) !important;
+    background: linear-gradient(135deg, #000000 0%, #000000 50%, #D4AF37 50%, #D4AF37 100%) !important;
     background-attachment: fixed !important;
     min-height: 100vh;
     color: #ffffff;
@@ -61,7 +61,7 @@ body {
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: #FF0033;
+    color: #D4AF37;
     font-weight: bold;
 }
 
@@ -137,7 +137,7 @@ body {
     font-style: italic;
     text-transform: uppercase;
     margin-bottom: 25px;
-    border-bottom: 2px solid #FF0033;
+    border-bottom: 2px solid #D4AF37;
     padding-bottom: 8px;
 }
 
@@ -189,7 +189,7 @@ button[type="submit"],
 input[type="submit"] {
     width: 100% !important;
     padding: 14px 0 !important;
-    background-color: #FF0033 !important;
+    background-color: #D4AF37 !important;
     color: #ffffff !important;
     border: none !important;
     border-radius: 25px !important;

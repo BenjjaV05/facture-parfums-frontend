@@ -44,7 +44,7 @@ body {
 nav.navbar,
 .bg-body-tertiary {
   background-color: #ffffff !important;
-  border-bottom: 3px solid #CE1141;
+  border-bottom: 3px solid #D4AF37;
   padding: 12px 20px;
 }
 
@@ -57,7 +57,7 @@ nav.navbar,
 }
 
 .navbar .nav-link:hover, .navbar .nav-link.active {
-  color: #CE1141 !important;
+  color: #D4AF37 !important;
 }
 
 .navbar img {
@@ -79,17 +79,17 @@ nav.navbar,
 
 .nav-container { width: 100%; }
 .bg-bulls-dark { background-color: #111111 !important; }
-.text-bulls-red { color: #CE1141 !important; }
+.text-bulls-red { color: #D4AF37 !important; }
 
 .btn-bulls {
-  background-color: #CE1141;
+  background-color: #D4AF37;
   color: white;
   border: none;
   transition: background-color 0.2s ease-in-out;
 }
 
 .btn-bulls:hover {
-  background-color: #a00d32;
+  background-color: #9a7400;
   color: white;
 }
 
@@ -103,7 +103,7 @@ nav.navbar,
 }
 
 .titulo-tienda h1 {
-  color: #FF0033;
+  color: #D4AF37;
   font-style: italic;
   font-weight: 900;
   font-size: 2.5rem;
@@ -186,8 +186,8 @@ nav.navbar,
 
 .card:hover { 
   transform: translateY(-8px); 
-  border-color: #FF0033; 
-  box-shadow: 0 15px 35px rgba(255, 0, 51, 0.3);
+  border-color: #D4AF37; 
+  box-shadow: 0 15px 35px rgba(212, 175, 55, 0.3);
 }
 
 .brand-card {
@@ -197,7 +197,7 @@ nav.navbar,
 
 .brand-card:hover {
   transform: translateY(-5px);
-  border-color: #CE1141;
+  border-color: #D4AF37;
 }
 
 .brand-card img {
@@ -269,7 +269,7 @@ input[type="radio"] { display: none; }
   transition: background 0.3s ease;
 }
 
-.nav label:hover { background: #FF0033; }
+.nav label:hover { background: #D4AF37; }
 
 /* LÓGICA DEL CARRUSEL INTERNO */
 .r-1:checked ~ .slider .img-1 { opacity: 1; }
@@ -310,7 +310,7 @@ h2 {
 }
 
 .price { 
-  color: #FF0033; 
+  color: #D4AF37; 
   font-weight: bold; 
   font-size: 1.3rem; 
   margin-top: auto;
@@ -326,8 +326,8 @@ h2 {
   width: 100%;
   padding: 14px 0;
   background-color: #111111;
-  color: #FF0033 !important;
-  border: 2px solid #FF0033;
+  color: #D4AF37 !important;
+  border: 2px solid #D4AF37;
   border-radius: 25px;
   font-weight: bold;
   font-size: 0.95rem;
@@ -337,9 +337,9 @@ h2 {
 }
 
 .btn-buy:hover {
-  background-color: #FF0033;
+  background-color: #D4AF37;
   color: #ffffff !important;
-  box-shadow: 0 5px 15px rgba(255, 0, 51, 0.4);
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
 }
 
 /* ==========================================
@@ -368,7 +368,7 @@ h2 {
   position: absolute;
   top: 15px;
   right: 15px;
-  background-color: #FF0033;
+  background-color: #D4AF37;
   color: white;
   padding: 5px 12px;
   border-radius: 8px;
@@ -453,7 +453,7 @@ h2 {
 }
 
 .form-group input:focus {
-  border-color: #FF0033;
+  border-color: #D4AF37;
 }
 
 .size-picker {
@@ -486,15 +486,15 @@ h2 {
 }
 
 .size-picker label:hover {
-  border-color: #FF0033;
-  color: #FF0033;
+  border-color: #D4AF37;
+  color: #D4AF37;
 }
 
 .size-picker input[type="radio"]:checked + label {
-  background-color: #FF0033;
-  border-color: #FF0033;
+  background-color: #D4AF37;
+  border-color: #D4AF37;
   color: #ffffff;
-  box-shadow: 0 0 10px rgba(255, 0, 51, 0.5);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
 }
 
 .btn-back {
@@ -521,7 +521,7 @@ h2 {
    ========================================== */
 .footer-sneakers {
   background-color: #0c0c0c;
-  border-top: 3px solid #FF0033;
+  border-top: 3px solid #D4AF37;
   padding-top: 50px;
   margin-top: auto;
   position: relative;
@@ -548,7 +548,7 @@ h2 {
 }
 
 .footer-brand span {
-  color: #FF0033;
+  color: #D4AF37;
 }
 
 .footer-title {
@@ -587,7 +587,7 @@ h2 {
 }
 
 .footer-links a:hover {
-  color: #FF0033;
+  color: #D4AF37;
   padding-left: 5px;
 }
 
@@ -613,8 +613,8 @@ h2 {
 }
 
 .social-links a:hover {
-  background-color: #FF0033;
-  border-color: #FF0033;
+  background-color: #D4AF37;
+  border-color: #D4AF37;
   transform: translateY(-3px);
 }
 
@@ -636,11 +636,11 @@ h2 {
 }
 
 .footer-newsletter input:focus {
-  border-color: #FF0033;
+  border-color: #D4AF37;
 }
 
 .footer-newsletter button {
-  background-color: #FF0033;
+  background-color: #D4AF37;
   color: #ffffff;
   border: none;
   padding: 0 16px;
@@ -651,7 +651,7 @@ h2 {
 }
 
 .footer-newsletter button:hover {
-  background-color: #a00d32;
+  background-color: #9a7400;
 }
 
 .footer-bottom {
